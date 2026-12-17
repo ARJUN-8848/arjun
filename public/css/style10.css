@@ -1,0 +1,65 @@
+/* Hide on desktop */
+.mobile-space{
+    display:none;
+}
+
+/* Show only on mobile */
+@media (max-width:991px){
+
+    .mobile-space{
+        display:block;
+    }
+
+}
+/* Visible on desktop */
+.desktop-only{
+    display:block;
+}
+
+/* Hide on mobile */
+@media (max-width:991px){
+
+    .desktop-only{
+        display:none !important;
+    }
+
+}
+
+
+/* Hide only on mobile */
+@media (max-width: 991px) {
+    .desktop-awards-section {
+        display: none !important;
+    }
+}
+
+/* Hide by default (Desktop & Tablet) */
+.mobile-only-awards {
+    display: none;
+}
+
+/* Show only on mobile */
+@media (max-width: 991px) {
+    .mobile-only-awards {
+        display: block !important;
+    }
+}
+
+/* Show on desktop */
+.desktop-break {
+    display: block;
+}
+
+/* Hide on mobile */
+@media (max-width: 991px) {
+    .desktop-break {
+        display: none;
+    }
+}
+
+
+.heading123 {
+    text-decoration: underline;
+    text-underline-offset: 8px;
+    text-decoration-thickness: 3px;
+}

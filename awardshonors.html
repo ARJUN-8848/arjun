@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+    <title>My Projects | Arjun Creative Full-Stack Developer</title>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="author" content="ThemeZaa" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <meta
+      name="description"
+      content="I am Arjun S, an MBA (HR & Marketing) candidate and ex-Junior Web Developer from Trivandrum, skilled in HR analytics, employee engagement, marketing strategies, and business solutions."
+    />
+    <meta
+      name="keywords"
+      content="Arjun S, MBA HR, MBA Marketing, HR Candidate, Marketing Candidate, Junior Web Developer, HR Analytics, Employee Engagement, Recruitment, Business Strategy, Marketing Strategy, Trivandrum, Kerala, Portfolio"
+    />
+    
+    <link rel="shortcut icon" href="images/arjunimages/2.png" vite-ignore />
+    <link rel="apple-touch-icon" href="images/arjunimages/2.png" vite-ignore />
+    <link
+      rel="apple-touch-icon"
+      sizes="72x72"
+      href="images/arjunimages/2.png" vite-ignore />
+    <link
+      rel="apple-touch-icon"
+      sizes="114x114"
+      href="images/arjunimages/2.png" vite-ignore />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin vite-ignore />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin vite-ignore />
+    
+    <link rel="stylesheet" href="css/vendors.min.css" vite-ignore />
+    <link rel="stylesheet" href="css/icon.min.css" vite-ignore />
+    <link rel="stylesheet" href="css/style.css" vite-ignore />
+    <link rel="stylesheet" href="css/responsive.css" vite-ignore />
+    <link rel="stylesheet" href="demos/design-agency/design-agency.css" vite-ignore />
+    <link rel="stylesheet" href="css/style3.css" vite-ignore />
+    <link rel="stylesheet" href="css/style6.css" vite-ignore />
+    <link rel="stylesheet" href="css/styleaward.css" vite-ignore />
+    <link rel="stylesheet" href="css/footernew.css" vite-ignore />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" vite-ignore />
+  </head>
+<body
+    data-mobile-nav-style="full-screen-menu"
+    data-mobile-nav-bg-color="#000000"
+    class="custom-cursor"
+  >
+<div id="root" style="display:contents"></div>
+<script type="application/json" id="page-scripts">[{"src": "js/jquery.js"}, {"src": "js/vendors.min.js"}, {"src": "js/main.js"}, {"src": "js/projects.js"}, {"src": "js/projects1.js"}, {"code": "\n      // FIRST PROJECT SECTION\n      const container1 = document.getElementById(\"projects-container\");\n\n      projects.forEach((project) => {\n        container1.innerHTML += `\n\n                <div class=\"col icon-with-text-style-07\">\n\n                    <div class=\"h-100 hover-box dark-hover will-change-inherit feature-box \n                    pt-55px pb-55px ps-60px pe-60px overflow-hidden \n                    border-top border-start border-color-dark-gray text-start \n                    xl-p-50px lg-p-30px sm-p-50px sm-border-start sm-border-end xs-p-30px\">\n\n                        <div class=\"feature-box-icon min-h-150px mb-20 sm-min-h-100px\"> \n                            <i class=\"fa ${project.icon} icon-extra-large text-dark-gray\"><\/i>\n                        <\/div>\n\n                        <div class=\"feature-box-title fs-200 fw-600 text-black opacity-1 ls-minus-10px\">\n\n                            <a href=\"${project.link}\" target=\"_blank\" class=\"text-black\">\n                                ${project.title}\n                            <\/a>\n\n                        <\/div>\n\n                        <div class=\"feature-box-content last-paragraph-no-margin\">\n\n                            <span class=\"d-inline-block text-dark-gray fw-600 mb-5px fs-20\">\n                                ${project.shortTitle}\n                            <\/span>\n\n                            <p class=\"text-dark-gray fs-16 mb-0\">\n                                ${project.description}\n                            <\/p>\n\n                        <\/div>\n\n                        <div class=\"feature-box-overlay bg-dark-gray\"><\/div>\n\n                    <\/div>\n\n                <\/div>\n\n                `;\n      });\n\n      // SECOND PROJECT SECTION\n      const container2 = document.getElementById(\"projects1-container\");\n\n      projects1.forEach((project) => {\n        container2.innerHTML += `\n\n                <div class=\"col icon-with-text-style-07\">\n\n                    <div class=\"h-100 hover-box dark-hover will-change-inherit feature-box \n                    pt-55px pb-55px ps-60px pe-60px overflow-hidden \n                    border-top border-start border-color-dark-gray text-start \n                    xl-p-50px lg-p-30px sm-p-50px sm-border-start sm-border-end xs-p-30px\">\n\n                        <div class=\"feature-box-icon min-h-150px mb-20 sm-min-h-100px\"> \n                            <i class=\"fa ${project.icon} icon-extra-large text-dark-gray\"><\/i>\n                        <\/div>\n\n                        <div class=\"feature-box-title fs-200 fw-600 text-black opacity-1 ls-minus-10px\">\n\n                            <a href=\"${project.link}\" target=\"_blank\" class=\"text-black\">\n                                ${project.title}\n                            <\/a>\n\n                        <\/div>\n\n                        <div class=\"feature-box-content last-paragraph-no-margin\">\n\n                            <span class=\"d-inline-block text-dark-gray fw-600 mb-5px fs-20\">\n                                ${project.shortTitle}\n                            <\/span>\n\n                            <p class=\"text-dark-gray fs-16 mb-0\">\n                                ${project.description}\n                            <\/p>\n\n                        <\/div>\n\n                        <div class=\"feature-box-overlay bg-dark-gray\"><\/div>\n\n                    <\/div>\n\n                <\/div>\n\n                `;\n      });\n    "}]</script>
+<script>window.PAGE="Awardshonors"</script>
+<script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

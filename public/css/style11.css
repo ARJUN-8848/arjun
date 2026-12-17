@@ -1,0 +1,285 @@
+.portfolio-box {
+    padding: 0 10px;
+}
+
+.portfolio-caption {
+    text-align: center;
+    padding: 18px 10px 30px;
+}
+
+.portfolio-caption span {
+    display: block;
+    text-align: center;
+    line-height: 1.4;
+}
+
+
+
+/* ================================
+   IMAGE LIGHTBOX
+================================ */
+
+.portfolio-image img {
+    cursor: zoom-in;
+}
+
+/* Full-screen background */
+.image-lightbox {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.92);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 99999;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition:
+        opacity 0.35s ease,
+        visibility 0.35s ease;
+}
+
+/* Open state */
+.image-lightbox.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Large image */
+.image-lightbox img {
+    max-width: 92%;
+    max-height: 90vh;
+
+    object-fit: contain;
+
+    border-radius: 6px;
+
+    transform: scale(0.7);
+    opacity: 0;
+
+    transition:
+        transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1),
+        opacity 0.3s ease;
+}
+
+/* Zoom-in animation */
+.image-lightbox.active img {
+    transform: scale(1);
+    opacity: 1;
+}
+
+/* Close button */
+.image-lightbox-close {
+    position: absolute;
+    top: 25px;
+    right: 35px;
+
+    width: 45px;
+    height: 45px;
+
+    border: none;
+    background: rgba(255, 255, 255, 0.15);
+
+    color: #fff;
+    font-size: 32px;
+    line-height: 45px;
+
+    text-align: center;
+
+    border-radius: 50%;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+.image-lightbox-close:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: rotate(90deg);
+}
+
+/* Closing animation */
+.image-lightbox.closing img {
+    transform: scale(0.7);
+    opacity: 0;
+}
+
+.image-lightbox.closing {
+    opacity: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ================================
+   VIEW EXCEL FILE BUTTON
+================================ */
+
+.excel-view-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    margin-top: 18px;
+    padding: 11px 24px;
+
+    background: #217346;
+    color: #ffffff !important;
+
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+
+    text-decoration: none !important;
+
+    border-radius: 6px;
+    border: 1px solid #217346;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 15px rgba(33, 115, 70, 0.20);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+}
+
+/* Shimmer effect */
+.excel-view-btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+
+    width: 70%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.35),
+        transparent
+    );
+
+    transform: skewX(-20deg);
+
+    transition: left 0.6s ease;
+}
+
+/* Arrow */
+.excel-view-btn::after {
+    content: "→";
+
+    font-size: 17px;
+    font-weight: 400;
+
+    transition:
+        transform 0.3s ease;
+}
+
+/* Hover animation */
+.excel-view-btn:hover {
+    background: #185c37;
+    color: #ffffff !important;
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 10px 25px rgba(33, 115, 70, 0.30);
+}
+
+/* Shimmer on hover */
+.excel-view-btn:hover::before {
+    left: 130%;
+}
+
+/* Arrow moves */
+.excel-view-btn:hover::after {
+    transform: translateX(5px);
+}
+
+/* Click animation */
+.excel-view-btn:active {
+    transform: translateY(-1px) scale(0.97);
+
+    box-shadow:
+        0 4px 10px rgba(33, 115, 70, 0.20);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.powerbi-view-btn {
+    background: #f2c811;
+    border-color: #f2c811;
+    color: #1a1a1a !important;
+
+    box-shadow: 0 5px 15px rgba(242, 200, 17, 0.20);
+}
+
+.powerbi-view-btn:hover {
+    background: #d9b000;
+    border-color: #d9b000;
+    color: #1a1a1a !important;
+
+    box-shadow:
+        0 10px 25px rgba(242, 200, 17, 0.30);
+}
+
+

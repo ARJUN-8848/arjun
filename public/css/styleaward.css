@@ -1,0 +1,14 @@
+.award-image {
+    width: 450px;      /* Change as needed */
+    height: auto;
+    max-width: 100%;   /* Makes it responsive */
+}
+
+
+.outside-box-left-2000 {
+    margin-left: -5vw;
+}
+
+.outside-box-left-15 {
+    margin-left: -2vw;
+}

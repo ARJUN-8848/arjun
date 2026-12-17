@@ -1,0 +1,18 @@
+:root{--fx:#ff9857}
+.fx-bar.MuiLinearProgress-root{position:fixed;inset:0 0 auto;height:3px;z-index:999998;background:transparent}
+.fx-bar .MuiLinearProgress-bar{background:linear-gradient(90deg,#fea76f,var(--fx));box-shadow:0 0 12px var(--fx)}
+.fx-glow,.fx-ring{position:fixed;pointer-events:none;opacity:0;border-radius:50%;transform:translate(-50%,-50%)}
+.fx-glow{width:420px;height:420px;z-index:9998;background:radial-gradient(circle,rgba(255,152,87,.14),transparent 65%);transition:left .25s ease-out,top .25s ease-out}
+.fx-ring{width:30px;height:30px;z-index:999997;border:1.5px solid var(--fx);transition:left .08s,top .08s,width .2s,height .2s,background .2s}
+.fx-ring.is-active{width:52px;height:52px;background:rgba(255,152,87,.15)}
+.fx-ripple{position:fixed;width:16px;height:16px;margin:-8px;border-radius:50%;border:2px solid var(--fx);pointer-events:none;z-index:999997;animation:fx-ripple .6s ease-out forwards}
+@keyframes fx-ripple{to{transform:scale(6);opacity:0}}
+.btn,.excel-view-btn{transition:all .3s ease,translate .2s ease-out;background-image:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.35) 50%,transparent 65%);background-size:250% 100%;background-position:150% 0}
+.btn:hover,.excel-view-btn:hover{background-position:-50% 0;box-shadow:0 10px 30px rgba(255,152,87,.45);transition:all .3s ease,background-position .8s ease,translate .1s}
+.fx-card{position:relative;box-shadow:0 24px 55px rgba(0,0,0,.18),0 0 0 1px rgba(255,152,87,.5)!important;transition:rotate .1s,box-shadow .3s}
+.fx-card::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:5;background:radial-gradient(circle at var(--px) var(--py),rgba(255,152,87,.22),transparent 55%)}
+.fx-top.MuiFab-root{position:fixed;right:24px;bottom:90px;z-index:9999;background:#232323;color:#fff;font-size:22px}
+.fx-top.MuiFab-root:hover{background:var(--fx)}
+::selection{background:var(--fx);color:#fff}
+@media (pointer:coarse){.fx-glow,.fx-ring{display:none}}
+@media print{.fx-glow,.fx-ring,.fx-bar{display:none}}
